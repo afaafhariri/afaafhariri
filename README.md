@@ -12,6 +12,6 @@
 
 <p align="center">
   Backend and cloud-native developer currently focused on building AI agents and reliable systems.
-  Lately, I've been working on <a href="https://github.com/afaafhariri/stackowl"><b>stackowl</b></a> and <a href="https://github.com/afaafhariri/k8s-db-operator"><b>k8s-db-operator</b></a>.
+  Lately, I've been working on <a href="https://github.com/afaafhariri/stackowl"><b>stackowl</b></a>, an incident triage agent, and <a href="https://github.com/afaafhariri/k8s-db-operator"><b>k8s-db-operator</b></a>, a k8s operator to automate PostgreSQL migration and provisioning.
   Always open to connecting around distributed systems, cloud infrastructure, and agentic workflows.
 </p>
