@@ -1,1 +1,1 @@
-[![afaafhariri's GitHub stats](https://gitshine.com/card/afaafhariri?theme=night&layout=city)](https://gitshine.com/stats/afaafhariri)
+[![Banner](https://gitshine.com/banner?title=HARIRI&subtitle=Cloud-native+%C2%B7+Agentic+AI+%C2%B7+Backend&theme=night)](https://gitshine.com/widgets)
