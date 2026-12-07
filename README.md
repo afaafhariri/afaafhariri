@@ -5,4 +5,7 @@
   <!-- <a href="https://gitshine.com/stats">
     <img src="https://gitshine.com/card/afaafhariri?theme=night&layout=languages"/>
   </a> -->
+  <a href="https://github-stats-extended.vercel.app/api?username=afaafhariri&rank_icon=rank&custom_title=Hariri%27s%20Stats&show_icons=true&include_all_commits=true&theme=dark">
+    <img src="https://github-stats-extended.vercel.app/api?username=afaafhariri&rank_icon=rank&custom_title=Hariri%27s%20Stats&show_icons=true&include_all_commits=true&theme=dark"/>
+  </a>
 </p>
